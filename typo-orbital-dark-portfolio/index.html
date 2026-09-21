@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Your Name</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Configuration -->
+    <script src="config.js"></script>
+</head>
+<body class="bg-gray-900 text-white font-inter">
+    <!-- Fixed Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-gray-900/95 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-xl font-bold text-blue-400" id="nav-logo">Portfolio</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link hover:text-blue-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-link hover:text-blue-400 transition-colors">About</a>
+                    <a href="#skills" class="nav-link hover:text-blue-400 transition-colors">Skills</a>
+                    <a href="#certificates" class="nav-link hover:text-blue-400 transition-colors">Certificates</a>
+                    <a href="#work" class="nav-link hover:text-blue-400 transition-colors">Work</a>
+                    <a href="#education" class="nav-link hover:text-blue-400 transition-colors">Education</a>
+                    <a href="#projects" class="nav-link hover:text-blue-400 transition-colors">Projects</a>
+                    <a href="#blog" class="nav-link hover:text-blue-400 transition-colors">Blog</a>
+                    <a href="#contact" class="nav-link hover:text-blue-400 transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white hover:text-blue-400">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="nav-link hover:text-blue-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-link hover:text-blue-400 transition-colors">About</a>
+                    <a href="#skills" class="nav-link hover:text-blue-400 transition-colors">Skills</a>
+                    <a href="#certificates" class="nav-link hover:text-blue-400 transition-colors">Certificates</a>
+                    <a href="#work" class="nav-link hover:text-blue-400 transition-colors">Work</a>
+                    <a href="#education" class="nav-link hover:text-blue-400 transition-colors">Education</a>
+                    <a href="#projects" class="nav-link hover:text-blue-400 transition-colors">Projects</a>
+                    <a href="#blog" class="nav-link hover:text-blue-400 transition-colors">Blog</a>
+                    <a href="#contact" class="nav-link hover:text-blue-400 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Side - Text Content -->
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-5xl lg:text-6xl font-bold">
+                            Hi, I'm <span class="text-blue-400" id="hero-name">Your Name</span>
+                        </h1>
+                        <div class="text-2xl lg:text-3xl text-gray-300">
+                            <span id="typing-text"></span>
+                            <span class="typing-cursor">|</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#" id="download-cv-btn" class="btn-primary">
+                            <i class="fas fa-download mr-2"></i>
+                            Download CV
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            <i class="fas fa-envelope mr-2"></i>
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Side - Orbital Animation -->
+                <div class="flex justify-center">
+                    <div class="orbital-container">
+                        <div class="profile-image-container">
+                            <img id="profile-image" src="assets/images/sumon-profile.png" alt="Sumon Paul profile" class="profile-image">
+                        </div>
+                        <div id="orbital-logos" class="orbital-logos">
+                            <!-- Orbital logos will be dynamically inserted here -->
+                            <div class="orbital-logo" style="animation: orbit1 20s linear infinite;">
+                                <img src="assets/icons/aws.svg" alt="AWS">
+                            </div>
+                            <div class="orbital-logo" style="animation: orbit2 20s linear infinite;">
+                                <img src="assets/icons/docker.svg" alt="Docker">
+                            </div>
+                            <div class="orbital-logo" style="animation: orbit3 20s linear infinite;">
+                                <img src="assets/icons/python.svg" alt="Python">
+                            </div>
+                            <div class="orbital-logo" style="animation: orbit4 20s linear infinite;">
+                                <img src="assets/icons/git.svg" alt="Git">
+                            </div>
+                            <!-- Add more as needed -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gray-800 rounded-lg p-8 shadow-lg">
+                    <p id="about-description" class="text-lg text-gray-300 leading-relaxed">
+                        <!-- About description will be loaded from config -->
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Skills</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div id="skills-grid" class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
+                <!-- Skills will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-20 bg-gray-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Certificates</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div id="certificates-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Certificates will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Work History Section -->
+    <section id="work" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Work Experience</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div id="work-timeline" class="work-timeline">
+                    <!-- Work history will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-gray-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Education</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div id="education-timeline" class="education-timeline">
+                    <!-- Education will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Projects</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Projects will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Section -->
+    <section id="blog" class="py-20 bg-gray-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Latest Blog Posts</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div id="blog-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog posts will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div class="space-y-8">
+                        <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400">Email</p>
+                                    <p id="contact-email" class="text-white">your.email@example.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400">Phone</p>
+                                    <p id="contact-phone" class="text-white">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400">Location</p>
+                                    <p id="contact-location" class="text-white">Your City, Country</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div>
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
+                                <input type="text" id="name" name="name" required 
+                                       class="contact-input w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                                <input type="email" id="email" name="email" required 
+                                       class="contact-input w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
+                                <textarea id="message" name="message" rows="5" required 
+                                          class="contact-input w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-full">
+                                <span id="form-btn-text">Send Message</span>
+                                <i id="form-btn-icon" class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                        <div id="form-status" class="mt-4 text-center hidden">
+                            <!-- Status messages will appear here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contact</h3>
+                    <div class="space-y-2 text-gray-400">
+                        <p id="footer-email">your.email@example.com</p>
+                        <p id="footer-phone">+1 (555) 123-4567</p>
+                        <p id="footer-location">Your City, Country</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+                    <div class="space-y-2">
+                        <a href="#about" class="block text-gray-400 hover:text-blue-400 transition-colors">About</a>
+                        <a href="#projects" class="block text-gray-400 hover:text-blue-400 transition-colors">Projects</a>
+                        <a href="#blog" class="block text-gray-400 hover:text-blue-400 transition-colors">Blog</a>
+                        <a href="#contact" class="block text-gray-400 hover:text-blue-400 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Follow Me</h3>
+                    <div id="social-links" class="flex space-x-4">
+                        <!-- Social media links will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 <span id="footer-name">Your Name</span>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
